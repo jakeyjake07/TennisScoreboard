@@ -9,7 +9,7 @@
 
         private static readonly string[] pointNames = { "Love", "Fifteen", "Thirty", "Forty" };
 
-        private static string GetPointNames(int score)
+        private static string GetPointName(int score)
         {
             if (score <= 3)
             {
@@ -62,7 +62,7 @@
 
             if (_playerAScore == _playerBScore)
             {
-                return $"{GetPointNames(_playerAScore)}-All";
+                return $"{GetPointName(_playerAScore)}-All";
             }
 
             return "";
@@ -75,16 +75,16 @@
 
                 if (_playerAScore - _playerBScore == 1)
                 {
-                    return ("AD", GetPointNames(_playerBScore));
+                    return ("AD", GetPointName(_playerBScore));
                 }
 
                 if (_playerBScore - _playerAScore == 1)
                 {
-                    return (GetPointNames(_playerAScore), "AD");
+                    return (GetPointName(_playerAScore), "AD");
                 }
             }
 
-            return (GetPointNames(_playerAScore), GetPointNames(_playerBScore));
+            return (GetPointName(_playerAScore), GetPointName(_playerBScore));
         }
 
         public void ResetGame()
