@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TennisScoreboard.Tests/TennisScoreboard.Tests.csproj" />
+  <Project Path="TennisScoreboard/TennisScoreboard.csproj" />
+</Solution>
